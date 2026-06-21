@@ -1,0 +1,8 @@
+# Optional tooling for regenerating the deliverables (not needed to run the app).
+#   - playwright : automated app screenshots (uses your installed Google Chrome)
+#   - markdown + xhtml2pdf : build reports/report.pdf from reports/report.md
+#
+# Install with:  pip install -r requirements-dev.txt
+playwright
+markdown
+xhtml2pdf
